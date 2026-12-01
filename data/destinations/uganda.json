@@ -4,7 +4,7 @@
   "name_ja": "ウガンダ",
   "kind": "country",
   "source_url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uganda",
-  "retrieved_at": "2026-11-01",
+  "retrieved_at": "2026-12-01",
   "page_notice_level": 2,
   "vaccines": [
     {
@@ -26,9 +26,9 @@
     {
       "name_en": "Cholera",
       "name_ja": "コレラ",
-      "category": "consider",
-      "category_ja": "検討",
-      "recommendation_en": "Areas of active cholera transmission are localized to Adjumani (last case reported 9-12 months ago) and Amuru (last case reported 9-12 months ago) in Uganda. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.\nVaccination may be considered for children and adults who are traveling to areas of active cholera transmission.",
+      "category": "not_recommended",
+      "category_ja": "推奨しない",
+      "recommendation_en": "There is no longer active cholera transmission and vaccine is not recommended.",
       "clinical_guidance_en": "Cholera - CDC Yellow Book"
     },
     {

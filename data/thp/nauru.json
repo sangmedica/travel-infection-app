@@ -4,7 +4,7 @@
   "name_ja": "ナウル",
   "source": "thp",
   "source_url": "https://travelhealthpro.org.uk/countries/nauru",
-  "retrieved_at": "2026-11-01",
+  "retrieved_at": "2026-12-01",
   "tiers": {
     "all": {
       "intro_en": "Travellers should be up to date with routine vaccination courses and boosters as recommended in the UK according to their age, medical history and individual risks.",
@@ -33,13 +33,13 @@
         {
           "name_en": "Dengue",
           "name_ja": null,
-          "desc_en": "Dengue is a viral infection spread by mosquitoes which mainly feed during daytime hours. It causes a flu-like illness, which can occasionally develop into a more serious life-threatening illness. Severe dengue is rare in travellers. The mosquitoes that spread dengue are more common in towns, cities and surrounding areas. Dengue in Nauru There is a risk of dengue in this country.Information on current outbreaks, where available, will be reported on our outbreak surveillance database.",
+          "desc_en": "Dengue is a viral infection spread by mosquitoes which mainly feed during daytime hours. It causes a flu-like illness, which can occasionally develop into a more serious life-threatening illness. Severe dengue is rare in travellers. The mosquitoes that spread dengue are more common in towns, cities and surrounding areas. Dengue in Naoero There is a risk of dengue in this country.Information on current outbreaks, where available, will be reported on our outbreak surveillance database.",
           "risk_en": "There is a risk of dengue in this country."
         },
         {
           "name_en": "Hepatitis B",
           "name_ja": null,
-          "desc_en": "Hepatitis B is a viral infection spread through blood, semen and vaginal fluids. This mostly occurs during sexual contact or as a result of blood-to-blood contact (for example from contaminated equipment during medical and dental procedures, tattooing or body piercing procedures, and sharing of intravenous needles). Mothers with the virus can also pass on the infection to their baby during childbirth. Hepatitis B in Nauru This country is considered to have an intermediate or high prevalence of hepatitis B.",
+          "desc_en": "Hepatitis B is a viral infection spread through blood, semen and vaginal fluids. This mostly occurs during sexual contact or as a result of blood-to-blood contact (for example from contaminated equipment during medical and dental procedures, tattooing or body piercing procedures, and sharing of intravenous needles). Mothers with the virus can also pass on the infection to their baby during childbirth. Hepatitis B in Naoero This country is considered to have an intermediate or high prevalence of hepatitis B.",
           "risk_en": "This country is considered to have an intermediate or high prevalence of hepatitis B."
         },
         {
@@ -51,7 +51,7 @@
         {
           "name_en": "Tuberculosis",
           "name_ja": null,
-          "desc_en": "TB is a bacterial infection most commonly affecting the lungs but can affect any part of the body. When a person with TB in their lungs or throat coughs or sneezes they could pass TB on to other people. TB is curable but can be serious if not treated. The BCG vaccination helps to protect some people, particularly babies and young children who are at increased risk from TB. Tuberculosis in Nauru This country has reported an annual TB incidence of greater than or equal to 40 cases per 100,000 population at least once in the last five years (further details).",
+          "desc_en": "TB is a bacterial infection most commonly affecting the lungs but can affect any part of the body. When a person with TB in their lungs or throat coughs or sneezes they could pass TB on to other people. TB is curable but can be serious if not treated. The BCG vaccination helps to protect some people, particularly babies and young children who are at increased risk from TB. Tuberculosis in Naoero This country has reported an annual TB incidence of greater than or equal to 40 cases per 100,000 population at least once in the last five years (further details).",
           "risk_en": "This country has reported an annual TB incidence of greater than or equal to 40 cases per 100,000 population at least once in the last five years (further details)."
         },
         {

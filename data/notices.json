@@ -1,57 +1,76 @@
 [
   {
-    "id": "ebola-kenya",
+    "id": "chikungunya-honduras",
+    "level": 2,
+    "title_en": "Level 2 - Chikungunya in Honduras",
+    "topic_en": "Chikungunya",
+    "place_en": "Honduras",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "honduras"
+    ],
+    "summary_en": "There is an outbreak of chikungunya in El Paraíso, Honduras. You can protect yourself by preventing mosquito bites.",
+    "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras",
+    "published": "2026-11-25",
+    "source": "cdc",
+    "title_ja": null,
+    "topic_ja": "チクングニア熱"
+  },
+  {
+    "id": "yellow-fever-south-sudan",
+    "level": 2,
+    "title_en": "Level 2 - Yellow Fever in the Republic of South Sudan",
+    "topic_en": "Yellow Fever",
+    "place_en": "the Republic of South Sudan",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "south-sudan",
+      "sudan"
+    ],
+    "summary_en": "There is an outbreak of yellow fever in Yei and Morobo Counties of South Sudan.",
+    "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan",
+    "published": "2026-11-25",
+    "source": "cdc",
+    "title_ja": null,
+    "topic_ja": "黄熱"
+  },
+  {
+    "id": "mdr-typhoid-senegal",
     "level": 1,
-    "title_en": "Level 1 - Ebola Bundibugyo Virus Disease in Kenya",
-    "topic_en": "Ebola Bundibugyo Virus Disease",
-    "place_en": "Kenya",
+    "title_en": "Level 1 - Multidrug-Resistant Typhoid Fever in Senegal",
+    "topic_en": "Multidrug-Resistant Typhoid Fever",
+    "place_en": "Senegal",
     "countries": [],
     "is_global": false,
     "matched_slugs": [
-      "kenya"
+      "senegal"
     ],
-    "summary_en": "The Kenyan Ministry of Health has confirmed an imported case, as well as other linked cases, of Ebola disease caused by Bundibugyo virus in Nairobi, Kenya.",
-    "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya",
-    "published": "2026-10-19",
+    "summary_en": "Cases of multidrug-resistant (MDR) typhoid fever are being reported among returning travelers from Senegal.",
+    "url": "https://wwwnc.cdc.gov/travel/notices/level1/mdr-typhoid-senegal",
+    "published": "2026-11-18",
     "source": "cdc",
     "title_ja": null,
-    "topic_ja": "ブンディブギョウイルス病（エボラ属）"
+    "topic_ja": null
   },
   {
-    "id": "yellow-fever-ghana",
+    "id": "malaria-panama",
     "level": 2,
-    "title_en": "Level 2 - Yellow Fever in Ghana",
-    "topic_en": "Yellow Fever",
-    "place_en": "Ghana",
+    "title_en": "Level 2 - Malaria in Panama",
+    "topic_en": "Malaria",
+    "place_en": "Panama",
     "countries": [],
     "is_global": false,
     "matched_slugs": [
-      "ghana"
+      "panama"
     ],
-    "summary_en": "There is an outbreak of yellow fever in the Upper West Region of Ghana. Travelers to the Upper West Region should take steps to prevent yellow fever by getting vaccinated at least 10 days before travel and taking steps to prevent mosquito bites.",
-    "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana",
-    "published": "2026-10-16",
+    "summary_en": "Increased cases of malaria have been reported in areas of Panama that were previously considered no-risk.",
+    "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama",
+    "published": "2026-11-17",
     "source": "cdc",
     "title_ja": null,
-    "topic_ja": "黄熱"
-  },
-  {
-    "id": "yellow-fever-colombia",
-    "level": 2,
-    "title_en": "Level 2 - Yellow Fever in Colombia",
-    "topic_en": "Yellow Fever",
-    "place_en": "Colombia",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "colombia"
-    ],
-    "summary_en": "An increased number of cases of yellow fever have been reported in Colombia.",
-    "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia",
-    "published": "2026-10-16",
-    "source": "cdc",
-    "title_ja": null,
-    "topic_ja": "黄熱"
+    "topic_ja": "マラリア"
   },
   {
     "id": "dengue-global",
@@ -76,13 +95,16 @@
       "Ecua",
       "Ecuador",
       "including the Galápagos Islands",
-      "Panama"
+      "Panama",
+      "Chad",
+      "Peru"
     ],
     "is_global": true,
     "matched_slugs": [
       "bangladesh",
       "bolivia",
       "cambodia",
+      "chad",
       "colombia",
       "costa-rica",
       "cuba",
@@ -92,16 +114,77 @@
       "maldives",
       "marshall-islands",
       "panama",
+      "peru",
       "sri-lanka",
       "vanuatu",
       "vietnam"
     ],
     "summary_en": "Dengue is a year-round risk in many parts of the world, with outbreaks commonly occurring every 2–5 years. Travelers to risk areas should prevent mosquito bites.",
     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global",
-    "published": "2026-10-02",
+    "published": "2026-11-10",
     "source": "cdc",
     "title_ja": null,
     "topic_ja": "デング熱（世界的流行）"
+  },
+  {
+    "id": "yellow-fever-ghana",
+    "level": 2,
+    "title_en": "Level 2 - Yellow Fever in Burkina Faso, Côte d’Ivoire, and Ghana",
+    "topic_en": "Yellow Fever",
+    "place_en": "Burkina Faso, Côte d’Ivoire, and Ghana",
+    "countries": [
+      "Ghana",
+      "Burkina Faso",
+      "Côte d'Ivoire (Ivory Coast)"
+    ],
+    "is_global": false,
+    "matched_slugs": [
+      "burkina-faso",
+      "ghana",
+      "ivory-coast"
+    ],
+    "summary_en": "There are outbreaks of yellow fever in the Nando Region of Burkina Faso, Bounkani Region of Côte d’Ivoire, and the Upper West Region of Ghana. Travelers to these regions should take steps to prevent yellow fever by getting vaccinated at least 10 days before travel and taking steps to prevent mosquito bites.",
+    "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana",
+    "published": "2026-11-09",
+    "source": "cdc",
+    "title_ja": null,
+    "topic_ja": "黄熱"
+  },
+  {
+    "id": "ebola-kenya",
+    "level": 1,
+    "title_en": "Level 1 - Ebola Bundibugyo Virus Disease in Kenya",
+    "topic_en": "Ebola Bundibugyo Virus Disease",
+    "place_en": "Kenya",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "kenya"
+    ],
+    "summary_en": "The Kenyan Ministry of Health has confirmed an imported case, as well as other linked cases, of Ebola disease caused by Bundibugyo virus in Nairobi, Kenya.",
+    "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya",
+    "published": "2026-10-19",
+    "source": "cdc",
+    "title_ja": null,
+    "topic_ja": "ブンディブギョウイルス病（エボラ属）"
+  },
+  {
+    "id": "yellow-fever-colombia",
+    "level": 2,
+    "title_en": "Level 2 - Yellow Fever in Colombia",
+    "topic_en": "Yellow Fever",
+    "place_en": "Colombia",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "colombia"
+    ],
+    "summary_en": "An increased number of cases of yellow fever have been reported in Colombia.",
+    "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia",
+    "published": "2026-10-16",
+    "source": "cdc",
+    "title_ja": null,
+    "topic_ja": "黄熱"
   },
   {
     "id": "global-polio",
@@ -391,24 +474,6 @@
     "source": "cdc",
     "title_ja": null,
     "topic_ja": "ジフテリア"
-  },
-  {
-    "id": "malaria-yemen",
-    "level": 2,
-    "title_en": "Level 2 - Malaria in Yemen",
-    "topic_en": "Malaria",
-    "place_en": "Yemen",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "yemen"
-    ],
-    "summary_en": "Increased cases of malaria have been reported in Yemen, including in areas that were previously considered low-risk.",
-    "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-yemen",
-    "published": "2026-06-11",
-    "source": "cdc",
-    "title_ja": null,
-    "topic_ja": "マラリア"
   },
   {
     "id": "chikungunya-french-guiana",

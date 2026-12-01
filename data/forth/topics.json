@@ -1,5 +1,83 @@
 [
   {
+    "id": "topics-2026-20261130-00001-html",
+    "source": "forth",
+    "level": null,
+    "title_ja": "黄熱－アフリカ地域(2026年11月6日）",
+    "title_en": null,
+    "topic_ja": "黄熱",
+    "topic_en": "Yellow fever",
+    "place_ja": "アフリカ地域(2026年11月6日）",
+    "place_en": null,
+    "is_outbreak": true,
+    "is_global": true,
+    "matched_slugs": [],
+    "summary_ja": "",
+    "summary_en": null,
+    "url": "https://www.forth.go.jp/topics/2026/20261130_00001.html",
+    "published": "2026-11-30"
+  },
+  {
+    "id": "topics-2026-20261125-00001-html",
+    "source": "forth",
+    "level": null,
+    "title_ja": "中東呼吸器症候群コロナウイルス－サウジアラビア王国（2026年10月15日）",
+    "title_en": null,
+    "topic_ja": "中東呼吸器症候群コロナウイルス",
+    "topic_en": null,
+    "place_ja": "サウジアラビア王国",
+    "place_en": null,
+    "is_outbreak": true,
+    "is_global": false,
+    "matched_slugs": [
+      "saudi-arabia"
+    ],
+    "summary_ja": "",
+    "summary_en": null,
+    "url": "https://www.forth.go.jp/topics/2026/20261125_00001.html",
+    "published": "2026-11-25"
+  },
+  {
+    "id": "topics-2026-20261116-00001-html",
+    "source": "forth",
+    "level": null,
+    "title_ja": "ブンディブギョウイルスによるエボラ出血熱－コンゴ民主共和国（2026年10月8日）",
+    "title_en": null,
+    "topic_ja": "ブンディブギョウイルスによるエボラ出血熱",
+    "topic_en": null,
+    "place_ja": "コンゴ民主共和国",
+    "place_en": null,
+    "is_outbreak": true,
+    "is_global": false,
+    "matched_slugs": [
+      "democratic-republic-of-congo"
+    ],
+    "summary_ja": "",
+    "summary_en": null,
+    "url": "https://www.forth.go.jp/topics/2026/20261116_00001.html",
+    "published": "2026-11-16"
+  },
+  {
+    "id": "topics-2026-20261106-00001-html",
+    "source": "forth",
+    "level": null,
+    "title_ja": "原因不明の肺炎－ロシア連邦（2026年10月10日）",
+    "title_en": null,
+    "topic_ja": "原因不明の肺炎",
+    "topic_en": null,
+    "place_ja": "ロシア連邦",
+    "place_en": null,
+    "is_outbreak": true,
+    "is_global": false,
+    "matched_slugs": [
+      "russia"
+    ],
+    "summary_ja": "",
+    "summary_en": null,
+    "url": "https://www.forth.go.jp/topics/2026/20261106_00001.html",
+    "published": "2026-11-06"
+  },
+  {
     "id": "topics-newpage-00582-html",
     "source": "forth",
     "level": null,
@@ -892,83 +970,5 @@
     "summary_en": null,
     "url": "https://www.forth.go.jp/topics/2025/20250120_00001.html",
     "published": "2025-01-21"
-  },
-  {
-    "id": "topics-2024-20241227-00002-html",
-    "source": "forth",
-    "level": null,
-    "title_ja": "オロプーシェ熱－アメリカ大陸地域",
-    "title_en": null,
-    "topic_ja": "オロプーシェ熱",
-    "topic_en": null,
-    "place_ja": "アメリカ大陸地域",
-    "place_en": null,
-    "is_outbreak": true,
-    "is_global": true,
-    "matched_slugs": [],
-    "summary_ja": "",
-    "summary_en": null,
-    "url": "https://www.forth.go.jp/topics/2024/20241227_00002.html",
-    "published": "2024-12-27"
-  },
-  {
-    "id": "topics-2024-20241227-00001-html",
-    "source": "forth",
-    "level": null,
-    "title_ja": "マールブルグ病－ルワンダ共和国（2024.11.13更新版）",
-    "title_en": null,
-    "topic_ja": "マールブルグ病",
-    "topic_en": "Marburg virus disease",
-    "place_ja": "ルワンダ共和国",
-    "place_en": null,
-    "is_outbreak": true,
-    "is_global": false,
-    "matched_slugs": [
-      "rwanda"
-    ],
-    "summary_ja": "",
-    "summary_en": null,
-    "url": "https://www.forth.go.jp/topics/2024/20241227_00001.html",
-    "published": "2024-12-27"
-  },
-  {
-    "id": "topics-2024-20241220-00001-html",
-    "source": "forth",
-    "level": null,
-    "title_ja": "マラリア－エチオピア連邦民主共和国",
-    "title_en": null,
-    "topic_ja": "マラリア",
-    "topic_en": null,
-    "place_ja": "エチオピア連邦民主共和国",
-    "place_en": null,
-    "is_outbreak": true,
-    "is_global": false,
-    "matched_slugs": [
-      "ethiopia"
-    ],
-    "summary_ja": "",
-    "summary_en": null,
-    "url": "https://www.forth.go.jp/topics/2024/20241220_00001.html",
-    "published": "2024-12-20"
-  },
-  {
-    "id": "topics-2024-20241206-00001-html",
-    "source": "forth",
-    "level": null,
-    "title_ja": "マールブルグ病－ルワンダ共和国（2024.10.11更新版）",
-    "title_en": null,
-    "topic_ja": "マールブルグ病",
-    "topic_en": "Marburg virus disease",
-    "place_ja": "ルワンダ共和国",
-    "place_en": null,
-    "is_outbreak": true,
-    "is_global": false,
-    "matched_slugs": [
-      "rwanda"
-    ],
-    "summary_ja": "",
-    "summary_en": null,
-    "url": "https://www.forth.go.jp/topics/2024/20241206_00001.html",
-    "published": "2024-12-06"
   }
 ]

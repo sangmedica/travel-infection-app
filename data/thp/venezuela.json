@@ -4,7 +4,7 @@
   "name_ja": "ベネズエラ",
   "source": "thp",
   "source_url": "https://travelhealthpro.org.uk/countries/venezuela",
-  "retrieved_at": "2026-11-01",
+  "retrieved_at": "2026-12-01",
   "tiers": {
     "all": {
       "intro_en": "Travellers should be up to date with routine vaccination courses and boosters as recommended in the UK according to their age, medical history and individual risks.",
@@ -69,8 +69,8 @@
         {
           "name_en": "Yellow fever",
           "name_ja": null,
-          "desc_en": "Yellow fever is a viral infection transmitted by mosquitoes which predominantly feed between dawn and dusk, but may also bite at night, especially in the jungle environment. Symptoms may be absent or mild, but in severe cases, it can cause internal bleeding, organ failure and death. Yellow fever in Venezuela There is a risk of yellow fever transmission in parts of this country (see below). Update March/April 2026: Venezuela is currently experiencing an outbreak of yellow fever. Cases have been reported across 14 states, including Lara, Carabobo and Aragua states which are outside of the recogn",
-          "risk_en": "There is a risk of yellow fever transmission in parts of this country (see below).Update March/April 2026: Venezuela is currently experiencing an outbreak of yellow fever. Cases have been reported across 14 states, including Lara, Carabobo and Aragua states which are outside of the recognised yellow fever risk area (see map). Travellers to Lara, Carabobo and Aragua states should consider yellow fever vaccination given the current situation. Please check the News and Outbreaks tabs for updates."
+          "desc_en": "Yellow fever is a viral infection transmitted by mosquitoes which predominantly feed between dawn and dusk, but may also bite at night, especially in the jungle environment. Symptoms may be absent or mild, but in severe cases, it can cause internal bleeding, organ failure and death. Yellow fever in Venezuela There is a risk of yellow fever transmission in parts of this country (see below). Update November 2026: Venezuela is currently experiencing an outbreak of yellow fever. Cases have been reported in states which are outside of the recognised yellow fever risk area, including Lara, Carabobo,",
+          "risk_en": "There is a risk of yellow fever transmission in parts of this country (see below).Update November 2026: Venezuela is currently experiencing an outbreak of yellow fever. Cases have been reported in states which are outside of the recognised yellow fever risk area, including Lara, Carabobo, La Guaira (previously Vargas) and Aragua states (see map). Travellers visiting these areas, are encouraged to seek advice from a health professional as yellow fever vaccination may be recommended. Please check "
         }
       ]
     }

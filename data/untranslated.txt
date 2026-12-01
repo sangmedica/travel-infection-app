@@ -1,3 +1,4 @@
 # 未対訳の語（section<TAB>term）。data/translations.json の該当セクションに日本語を追記してください。
-# 最終更新: 2026-11-01
+# 最終更新: 2026-12-01
+notice_topics	Multidrug-Resistant Typhoid Fever
 transmission	Avoid bugs

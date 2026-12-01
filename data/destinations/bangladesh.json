@@ -4,7 +4,7 @@
   "name_ja": "バングラデシュ",
   "kind": "country",
   "source_url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh",
-  "retrieved_at": "2026-11-01",
+  "retrieved_at": "2026-12-01",
   "page_notice_level": 1,
   "vaccines": [
     {
@@ -36,7 +36,7 @@
       "name_ja": "コレラ",
       "category": "consider",
       "category_ja": "検討",
-      "recommendation_en": "Areas of active cholera transmission are localized to the division of Chittagong (last case reported 9-12 months ago) in Bangladesh. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.\nVaccination may be considered for children and adults who are traveling to areas of active cholera transmission.",
+      "recommendation_en": "Areas of active cholera transmission are localized to the division of Chittagong (last case reported in the past 3 months) in Bangladesh. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.\nVaccination may be considered for children and adults who are traveling to areas of active cholera transmission.",
       "clinical_guidance_en": "Cholera - CDC Yellow Book"
     },
     {

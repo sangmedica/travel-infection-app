@@ -1,83 +1,35 @@
 [
   {
-    "id": "yellow-fever-in-venezuela",
+    "id": "dengue-in-dominican-republic",
     "source": "thp",
     "level": null,
-    "title_en": "Yellow fever in Venezuela",
-    "topic_en": "Yellow fever",
-    "place_en": "Venezuela",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "venezuela"
-    ],
-    "summary_en": "As of 10 October 2026, a total of 12 confirmed yellow fever cases, with four deaths, have now been reported in Venezuela during 2026; in the states of Aragua, Barinas, Delta Amacuro, La Guaira, Lara and Monagas. Yellow fever has also been detected in monkeys along the country's jungle corridors. Please see our Topics in Brief article for further details on yellow fever.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-29"
-  },
-  {
-    "id": "dengue-in-peru",
-    "source": "thp",
-    "level": null,
-    "title_en": "Dengue in Peru",
+    "title_en": "Dengue in Dominican Republic",
     "topic_en": "Dengue",
-    "place_en": "Peru",
+    "place_en": "Dominican Republic",
     "countries": [],
     "is_global": false,
     "matched_slugs": [
-      "peru"
+      "dominican-republic"
     ],
-    "summary_en": "As of 17 October 2026, a total of 76,784 dengue cases (59,728 confirmed) and 81 deaths have now been reported in Peru during 2026. Serotypes DENV-1, DENV-2 and DENV-3 have been identified. Please see our Topics in Brief article for further details on dengue.",
+    "summary_en": "As of 7 November 2026, a total of 1,801 suspected dengue fever cases, (644 confirmed, including one death), have been reported in the Domician Republic for 2026. Serotypes DEN-2 and DEN-4 have been recorded. Please see our Topics in Brief article for further details on dengue.",
     "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-28"
+    "published": "2026-12-01"
   },
   {
-    "id": "dengue-in-colombia",
+    "id": "dengue-in-sri-lanka",
     "source": "thp",
     "level": null,
-    "title_en": "Dengue in Colombia",
+    "title_en": "Dengue in Sri Lanka",
     "topic_en": "Dengue",
-    "place_en": "Colombia",
+    "place_en": "Sri Lanka",
     "countries": [],
     "is_global": false,
     "matched_slugs": [
-      "colombia"
+      "sri-lanka"
     ],
-    "summary_en": "As of 17 October 2026, a total of 91,419 dengue cases (64, 333 confirmed) and 69 deaths have now been reported in Columbia during 2026. Serotypes DENV-1, DENV-2, DENV-3 and DENV-4 have been identified. Please see our Topics in Brief article for further details on dengue.",
+    "summary_en": "As of 22 November 2026, the National Dengue Control Unit in Sri Lanka has reported a total of 112,082 dengue cases (82 deaths) in 2026. The Western Province accounted for 43.7% of total cases reported in the previous week (16-22 November 2026). Please see our Topics in Brief article for further details on dengue.",
     "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-28"
-  },
-  {
-    "id": "yellow-fever-in-ghana",
-    "source": "thp",
-    "level": null,
-    "title_en": "Yellow fever in Ghana",
-    "topic_en": "Yellow fever",
-    "place_en": "Ghana",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "ghana"
-    ],
-    "summary_en": "As of 19 October 2026, a total of 121 yellow fever cases (19 confirmed), with three deaths, have now been reported in the Upper West Region of Ghana. The outbreak response, including an emergency vaccination campaign, continues. Please see our Topics in Brief article for further details on yellow fever.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-28"
-  },
-  {
-    "id": "dengue-in-chad",
-    "source": "thp",
-    "level": null,
-    "title_en": "Dengue in Chad",
-    "topic_en": "Dengue",
-    "place_en": "Chad",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "chad"
-    ],
-    "summary_en": "As of 21 October 2026, a total of 4,004 suspected dengue cases (including 311 confirmed and 11 deaths) have been reported in Chad during 2026. Six provinces have been affected: Ennedi Ouest, Batha, N'Djamena, Ouadda&iuml;, Sila and Wadi Fira. Please see our Topics in Brief article for further details on dengue.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-27"
+    "published": "2026-12-01"
   },
   {
     "id": "ebola-disease-in-drc",
@@ -92,9 +44,170 @@
       "congo",
       "democratic-republic-of-congo"
     ],
-    "summary_en": "As of 25 October 2026, a total of 10,060 confirmed Ebola disease (Bundibugyo virus) cases and 4,887 deaths have been reported in The Democratic Republic of Congo. Eight provinces have reported cases: Ituri, North Kivu, South Kivu, Tshopo, Haut-Uele, Bas-Uele, South Ubangi and North Ubangi. Please see our Topics in Brief article for further details on Ebola disease.",
+    "summary_en": "As of 29 November 2026, a total of 12,366 confirmed Ebola disease (Bundibugyo virus) cases and 6,082 deaths have been reported in the Democratic Republic of Congo. Eight provinces have reported cases: Ituri, North Kivu, South Kivu, Tshopo, Haut-Uele, Bas-Uele, South Ubangi and North Ubangi. Please see our Topics in Brief article for further details on Ebola disease.",
     "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-27"
+    "published": "2026-12-01"
+  },
+  {
+    "id": "chapare-haemorrhagic-fever-in-bolivia",
+    "source": "thp",
+    "level": null,
+    "title_en": "Chapare haemorrhagic fever in Bolivia",
+    "topic_en": "Chapare haemorrhagic fever",
+    "place_en": "Bolivia",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "bolivia"
+    ],
+    "summary_en": "As of 8 November 2026, 13 cases (six deaths) of Chapare haemorrhagic fever have been confirmed in La Paz Department during 2026. Please see Chapare virus information for more information.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-30"
+  },
+  {
+    "id": "dengue-in-philippines",
+    "source": "thp",
+    "level": null,
+    "title_en": "Dengue in Philippines",
+    "topic_en": "Dengue",
+    "place_en": "Philippines",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "philippines"
+    ],
+    "summary_en": "As of 24 October 2026, a total of 223,292 dengue cases (87,461 confirmed) have been reported in the Philippines for 2026. Many areas have reportedly breached epidemic thresholds during September and October. Please see our Topics in Brief article for further details on dengue.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-30"
+  },
+  {
+    "id": "dengue-in-ecuador",
+    "source": "thp",
+    "level": null,
+    "title_en": "Dengue in Ecuador",
+    "topic_en": "Dengue",
+    "place_en": "Ecuador",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "ecuador"
+    ],
+    "summary_en": "As of 8 November 2026, a total of 48,422 dengue cases (including 50 deaths) have been reported in Ecuador for 2026. Serotypes DENV-1, DENV-2 and DENV-3 have been recorded. Please see our Topics in Brief article for further details on dengue.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-30"
+  },
+  {
+    "id": "cvdpv2-in-uganda",
+    "source": "thp",
+    "level": null,
+    "title_en": "cVDPV2 in Uganda",
+    "topic_en": "cVDPV2",
+    "place_en": "Uganda",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "uganda"
+    ],
+    "summary_en": "As of 30 November 2026, two further cVDPV2-positive environmental samples have been reported from Kampala. Samples were both collected on 3 November 2026. Please see our Topics in Brief article for further details on polio.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-30"
+  },
+  {
+    "id": "diphtheria-in-senegal",
+    "source": "thp",
+    "level": null,
+    "title_en": "Diphtheria in Senegal",
+    "topic_en": "Diphtheria",
+    "place_en": "Senegal",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "senegal"
+    ],
+    "summary_en": "As of 22 November 2026, a total of 619 confirmed diphtheria cases and 18 deaths have now been reported in Senegal for 2026. Confirmed cases have been reported from 13 regions. The highest number of cases have been recorded in Kaolack, Dakar and Thies. Please see our Topics in Brief article for further details on diphtheria.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-27"
+  },
+  {
+    "id": "yellow-fever-in-south-sudan",
+    "source": "thp",
+    "level": null,
+    "title_en": "Yellow fever in South Sudan",
+    "topic_en": "Yellow fever",
+    "place_en": "South Sudan",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "south-sudan",
+      "sudan"
+    ],
+    "summary_en": "As of 22 November 2026, a total of nine confirmed yellow fever cases, including six deaths, have been reported from Yei and Morobo counties in South Sudan during 2026. Please see our Topics in Brief article for further details on yellow fever.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-26"
+  },
+  {
+    "id": "lassa-fever-in-nigeria",
+    "source": "thp",
+    "level": null,
+    "title_en": "Lassa fever in Nigeria",
+    "topic_en": "Lassa fever",
+    "place_en": "Nigeria",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "nigeria"
+    ],
+    "summary_en": "As of 15 November 2026, a total of 1,226 confirmed Lassa fever cases, with 9,264 suspected cases, six probable cases and 278 deaths, have been reported across 26 states in Nigeria for 2026. This is an increase compared to the number of cases reported for the same period in 2025. Please see our Topics in Brief article for further details on Lassa fever.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-26"
+  },
+  {
+    "id": "zika-in-brazil",
+    "source": "thp",
+    "level": null,
+    "title_en": "Zika in Brazil",
+    "topic_en": "Zika",
+    "place_en": "Brazil",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "brazil"
+    ],
+    "summary_en": "As of 25 November 2026, a total of 14,412 cases of Zika virus disease have been reported in Brazil during 2026. Please see our Topics in Brief article for further details on Zika.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-25"
+  },
+  {
+    "id": "zika-in-argentina",
+    "source": "thp",
+    "level": null,
+    "title_en": "Zika in Argentina",
+    "topic_en": "Zika",
+    "place_en": "Argentina",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "argentina"
+    ],
+    "summary_en": "As of 25 November 2026, a total of 1,976 cases of Zika virus disease have been reported in Argentina during 2026. Please see our Topics in Brief article for further details on Zika.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-25"
+  },
+  {
+    "id": "zika-in-bolivia",
+    "source": "thp",
+    "level": null,
+    "title_en": "Zika in Bolivia",
+    "topic_en": "Zika",
+    "place_en": "Bolivia",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "bolivia"
+    ],
+    "summary_en": "As of 25 November 2026, a total of 1,879 cases of Zika virus disease have been reported in Bolivia during 2026. Please see our Topics in Brief article for further details on Zika.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-25"
   },
   {
     "id": "measles-in-usa",
@@ -108,9 +221,9 @@
     "matched_slugs": [
       "united-states"
     ],
-    "summary_en": "As of 23 October 2026, 4,588 confirmed measles cases have been reported across 47 states/jurisdictions in the United States, during 2026. This exceeds the number of cases reported for the whole of 2025 and is the highest number of measles cases reported in the US for 35 years. The highest number of cases have been reported in Pennsylvania (1,327), followed by South Carolina (670) and Utah (535). Please see our Topics in Brief article for further details on measles.",
+    "summary_en": "As of 20 November 2026, 5,838 confirmed measles cases have been reported across 47 states in the United States during 2026. Pennsylvania, Wisconsin, Utah and South Carolina have reported the highest number of cases. A number of measles related deaths have also been recorded, nine in Pennsylvania and three in Wisconsin. Please see our Topics in Brief article for further details on measles.",
     "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-27"
+    "published": "2026-11-25"
   },
   {
     "id": "cholera-in-zambia",
@@ -124,9 +237,73 @@
     "matched_slugs": [
       "zambia"
     ],
-    "summary_en": "As of 27 October 2026, a total of 1,548 cases (227 confirmed cases and 30 deaths) have been reported in Zambia since the cholera outbreak was declared on 28 July 2026. Cases have been reported across 18 districts in six provinces with the highest numbers reported in Lusaka and Chibombo districts. Please see our Topics in Brief article for further details on cholera.",
+    "summary_en": "As of 25 November 2026, a total of 3,730 cholera cases, including 519 confirmed cases and 83 deaths, have been reported in Zambia since the outbreak was declared on 28 July 2026. Cases have been reported across 29 districts in eight provinces, with the highest number of cases reported in Lusaka (2,384 cases) and Chibombo (380 cases) districts. Please see our Topics in Brief article for further details on cholera.",
     "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-27"
+    "published": "2026-11-25"
+  },
+  {
+    "id": "cvdpv1-in-syria",
+    "source": "thp",
+    "level": null,
+    "title_en": "cVDPV1 in Syria",
+    "topic_en": "cVDPV1",
+    "place_en": "Syria",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "syria"
+    ],
+    "summary_en": "As of 13 November 2026, a total of three circulating vaccine-derived poliovirus type 1 (cVDPV1) cases were reported in Deir-ez-Zor Governorate, Syria. Emergency surveillance activities are ongoing. Please see our Topics in Brief article for further details on polio.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-24"
+  },
+  {
+    "id": "cvdpv2-in-israel",
+    "source": "thp",
+    "level": null,
+    "title_en": "cVDPV2 in Israel",
+    "topic_en": "cVDPV2",
+    "place_en": "Israel",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "israel"
+    ],
+    "summary_en": "As of 18 November 2026, one environmental sample of circulating vaccine-derived poliovirus type 2 (cVDPV2) was reported in Israel (collected on 5 October 2026). Please see our Topics in Brief article for further details on polio.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-20"
+  },
+  {
+    "id": "dengue-in-peru",
+    "source": "thp",
+    "level": null,
+    "title_en": "Dengue in Peru",
+    "topic_en": "Dengue",
+    "place_en": "Peru",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "peru"
+    ],
+    "summary_en": "As of 8 November 2026, a total of 112,610 dengue cases, with 148 deaths, have now been reported in Peru during 2026. This is 238% higher than the same period in 2025. Please see our Topics in Brief article for further details on dengue.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-20"
+  },
+  {
+    "id": "yellow-fever-in-venezuela",
+    "source": "thp",
+    "level": null,
+    "title_en": "Yellow fever in Venezuela",
+    "topic_en": "Yellow fever",
+    "place_en": "Venezuela",
+    "countries": [],
+    "is_global": false,
+    "matched_slugs": [
+      "venezuela"
+    ],
+    "summary_en": "As of 7 November 2026, a total of 17 confirmed yellow fever cases, with eight deaths, have now been reported in Venezuela during 2026; in the states of Aragua, Barinas, Delta Amacuro, Gu&aacute;rico, La Guaira, Lara and Monagas. Yellow fever has also been detected in monkeys primarily in the central plains in the following states: Aragua, Gu&aacute;rico, Cojedes, Apure, Barinas, La Guaira, Portuguesa, Sucre and Yaracuy. Please see our Topics in Brief article for further details on yellow fever.",
+    "url": "https://travelhealthpro.org.uk/news",
+    "published": "2026-11-19"
   },
   {
     "id": "dengue-in-india",
@@ -140,187 +317,8 @@
     "matched_slugs": [
       "india"
     ],
-    "summary_en": "As of 19 October 2026, a total of a total of 70,140 dengue cases have been reported in India during 2026. Please see our Topics in Brief article for further details on dengue.",
+    "summary_en": "As of 16 November 2026, a total of a total of 104,004 dengue cases have been reported in India during 2026. Please see our Topics in Brief article for further details on dengue.",
     "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-26"
-  },
-  {
-    "id": "yellow-fever-in-c-te-d-ivoire",
-    "source": "thp",
-    "level": null,
-    "title_en": "Yellow fever in Côte d'Ivoire",
-    "topic_en": "Yellow fever",
-    "place_en": "Côte d'Ivoire",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [],
-    "summary_en": "As of 14 October 2026, a total of 23 yellow fever cases, with 11 deaths, have now been reported in C&ocirc;te d'Ivoire for 2026. An outbreak response, including an emergency vaccination campaign, is ongoing. Please see our Topics in Brief article for further details on yellow fever.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-26"
-  },
-  {
-    "id": "ebola-disease-in-kenya",
-    "source": "thp",
-    "level": null,
-    "title_en": "Ebola disease in Kenya",
-    "topic_en": "Ebola disease",
-    "place_en": "Kenya",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "congo",
-      "democratic-republic-of-congo",
-      "kenya"
-    ],
-    "summary_en": "As of 23 October 2026, a second Ebola disease (Bundibugyo virus) death has been reported in Kenya. This second fatal case was a direct close contact of the first case imported from the Democratic Republic of the Congo. All nine confirmed Ebola disease (Bundibugyo virus) cases in Kenya are linked to this index case and there is no evidence of community spread. Please see our Topics in Brief article for further details on Ebola disease.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-26"
-  },
-  {
-    "id": "shamonda-virus-in-france",
-    "source": "thp",
-    "level": null,
-    "title_en": "Shamonda virus in France",
-    "topic_en": "Shamonda virus",
-    "place_en": "France",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "france"
-    ],
-    "summary_en": "On 22 October 2026, French health authorities reported the first ever known case of Shamonda virus (SHAV) infection in a human. The case was severely immunosuppressed and died in early October. Some brain complications prior to his death were likely linked to the infection. It is thought that the individual contracted the virus following a bite from a midge in the East of France, where the virus has been been circulating in animals (mainly cattle) since spring/summer 2026. Local health authorities have advised there is no risk to the general population at present as this appears to be an isolated and exceptional case. Please see World Organisation for Animal Health for further details on Shamonda virus.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-22"
-  },
-  {
-    "id": "crimean-congo-haemorrhagic-fever-in-afghanistan",
-    "source": "thp",
-    "level": null,
-    "title_en": "Crimean-Congo haemorrhagic fever in Afghanistan",
-    "topic_en": "Crimean-Congo haemorrhagic fever",
-    "place_en": "Afghanistan",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "afghanistan",
-      "congo"
-    ],
-    "summary_en": "The World Health Organization have reported 1,669 suspected cases (71 deaths) of Crimean-Congo haemorrhagic fever (CCHF) across Afghanistan, Jan-Sept 2026. 220 cases were reported in September alone. Please see our Topics in Brief article for further details on CCHF.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-22"
-  },
-  {
-    "id": "usutu-virus-in-italy",
-    "source": "thp",
-    "level": null,
-    "title_en": "Usutu virus in Italy",
-    "topic_en": "Usutu virus",
-    "place_en": "Italy",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "italy"
-    ],
-    "summary_en": "As of 14 October 2026, a total of 18 Usutu virus cases have been reported in seven regions of Italy during 2026. Of these, eight have been reported in Lombardy, three in Lazio, two in Veneto and Marche and one case in each of Emilia-Romagna, Friuli-Venezia Giulia and Piedmont.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-22"
-  },
-  {
-    "id": "cvdpv2-in-kenya",
-    "source": "thp",
-    "level": null,
-    "title_en": "cVDPV2 in Kenya",
-    "topic_en": "cVDPV2",
-    "place_en": "Kenya",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "kenya"
-    ],
-    "summary_en": "One case of circulating vaccine-derived poliovirus type 2 (cVDPV2) has been detected in Kenya, during 2026. Please see our Topics in Brief article for further details on polio.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-21"
-  },
-  {
-    "id": "ebola-disease-in-nigeria-ex-uganda-drc",
-    "source": "thp",
-    "level": null,
-    "title_en": "Ebola disease in Nigeria ex Uganda & DRC",
-    "topic_en": "Ebola disease",
-    "place_en": "Nigeria ex Uganda & DRC",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "democratic-republic-of-congo",
-      "nigeria",
-      "uganda"
-    ],
-    "summary_en": "On 20 October 2026, according to the Federal Ministry of Health and Social Welfare of Nigeria, one case of Ebola disease (Bundibugyo virus) has been confirmed in the Federal Capital Territory, in a woman with a recent travel history to Uganda. According to the Ugandan Ministry of Health this individual had travelled through Uganda from DRC. Please see our Topics in Brief article for further details on Ebola disease.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-21"
-  },
-  {
-    "id": "diphtheria-in-morocco",
-    "source": "thp",
-    "level": null,
-    "title_en": "Diphtheria in Morocco",
-    "topic_en": "Diphtheria",
-    "place_en": "Morocco",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "morocco"
-    ],
-    "summary_en": "On 15 October 2026, the US Embassy and Consulate in Morocco stated that on 28 September 2026, the Ministry of Health of Morocco reported a small diphtheria outbreak, with clusters in multiple regions in Morocco. Health teams are tracing contacts and providing preventive treatment and vaccines. Please see our Topics in Brief article for further details on diphtheria.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-20"
-  },
-  {
-    "id": "west-nile-virus-in-albania",
-    "source": "thp",
-    "level": null,
-    "title_en": "West Nile virus in Albania",
-    "topic_en": "West Nile virus",
-    "place_en": "Albania",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "albania"
-    ],
-    "summary_en": "As of 16 October 2026, a total of seven cases of locally acquired West Nile virus have been reported in Albania during 2026. Please see our Topics in Brief article for further details on West Nile virus.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-20"
-  },
-  {
-    "id": "west-nile-virus-in-bulgaria",
-    "source": "thp",
-    "level": null,
-    "title_en": "West Nile virus in Bulgaria",
-    "topic_en": "West Nile virus",
-    "place_en": "Bulgaria",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "bulgaria"
-    ],
-    "summary_en": "As of 16 October 2026, a total of seven cases of locally acquired West Nile virus have been reported in Bulgaria during 2026. Please see our Topics in Brief article for further details on West Nile virus.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-20"
-  },
-  {
-    "id": "west-nile-virus-in-slovenia",
-    "source": "thp",
-    "level": null,
-    "title_en": "West Nile virus in Slovenia",
-    "topic_en": "West Nile virus",
-    "place_en": "Slovenia",
-    "countries": [],
-    "is_global": false,
-    "matched_slugs": [
-      "slovenia"
-    ],
-    "summary_en": "As of 16 October 2026, a total of three cases of locally acquired West Nile virus have been reported in Slovenia during 2026. Please see our Topics in Brief article for further details on West Nile virus.",
-    "url": "https://travelhealthpro.org.uk/news",
-    "published": "2026-10-20"
+    "published": "2026-11-19"
   }
 ]
